@@ -3,10 +3,10 @@
 TaskOps is a small task management application used to demonstrate a complete DevOps delivery workflow for a university lab. It combines a Python application and PostgreSQL database with automated testing, Docker images, Jenkins CI, Kubernetes deployment, Argo CD, infrastructure automation, monitoring, and centralized log collection.
 
 **Student:** Ansh Kapoor  
-**Repository:** [axdy02/devops-capstone](https://github.com/axdy02/devops-capstone)  
-**Container images:** [axdy02/taskops on Docker Hub](https://hub.docker.com/r/axdy02/taskops)  
+**Repository:** [boorahitesh20-dotcom/devops-capstone](boorahitesh20-dotcom/capstone)  
+**Container images:** [axdy02/taskops on Docker Hub](https://hub.docker.com/r/boorahitesh20-dotcom/taskops)  
 **Evidence date:** 27 November 2026  
-**Implementation reviewed:** [`10b0071`](https://github.com/axdy02/devops-capstone/tree/10b0071e5884dec4d65feebd1b34720b25a96cac)
+**Implementation reviewed:** [`10b0071`](boorahitesh20-dotcom/capstone/tree/10b0071e5884dec4d65feebd1b34720b25a96cac)
 
 ## Submission documents
 
